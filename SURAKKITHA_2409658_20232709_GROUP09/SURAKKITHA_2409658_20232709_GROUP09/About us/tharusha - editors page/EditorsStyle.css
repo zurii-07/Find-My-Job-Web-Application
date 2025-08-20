@@ -1,0 +1,164 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    background: #eff4fd;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #6482AD; 
+    width: 100%;
+}
+
+nav {
+    display: flex;
+    width: 84%;
+    margin: auto;
+    padding: 18px 0;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    width: 130px;
+    height: auto;
+    margin-right: 10px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #212121;
+}
+
+.hero {
+    position: relative;
+    width: 100%;
+    flex: 1;
+    background: #eff4fd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2em;
+}
+
+.Details {
+    max-width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.Details h1 {
+    font-size: 50px;
+    color: #212121;
+    margin-bottom: 20px;
+}
+
+.Details h1 span {
+    color: #7FA1C3;
+}
+
+.Details p {
+    color: #555;
+    line-height: 22px;
+}
+
+.Details a {
+    background: #212121;
+    padding: 10px 18px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #fff;
+    display: inline-block;
+    margin: 20px 0;
+    border-radius: 5px;
+}
+
+.images {
+    width: 45%;
+    height: 80%;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.images img.editorprofilepic {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 5px solid #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    object-fit: cover;
+    transition: bottom 1s, left 1s;
+}
+
+.contact, .tasks {
+    width: 84%;
+    margin: auto;
+    padding: 2em 0;
+}
+
+.contact h2, .tasks h2 {
+    font-size: 28px;
+    color: #212121;
+    margin-bottom: 20px;
+}
+
+.contact p, .tasks ul {
+    color: #555;
+    line-height: 22px;
+    margin-bottom: 10px;
+}
+
+.tasks ul {
+    list-style: none;
+    padding-left: 20px;
+}
+
+.tasks ul li {
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.tasks ul li::before {
+    content: "•";
+    color: #7FA1C3;
+    font-weight: bold;
+    display: inline-block; 
+    width: 1em;
+    margin-left: -1em;
+}
+
+footer {
+    background-color: #E2DAD6;
+    color: #fff;
+    text-align: center;
+    padding: 1em 0;
+    width: 100%;
+    position: relative;
+}

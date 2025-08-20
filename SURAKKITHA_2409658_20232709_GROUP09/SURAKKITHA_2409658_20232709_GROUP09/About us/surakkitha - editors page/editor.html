@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STUDENT 04</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f9;
+      color: #333;
+    }
+
+    .container {
+      min-height: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .content {
+      flex: 1;
+    }
+
+    header {
+      text-align: center;
+      padding: 50px 0;
+      background-color: black;
+      color: lightskyblue;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    .profile-pic {
+      display: block;
+      margin: 20px auto;
+      border-radius: 50%;
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border: 5px solid #ddd;
+      transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+
+    .profile-pic:hover {
+      transform: scale(1.1);
+      border-color: #4a90e2;
+    }
+
+    .contact-info {
+      margin: 20px 0;
+      font-size: 1.1em;
+      text-align: center;
+    }
+
+    .contact-info b {
+      color: #333;
+    }
+
+    .contact-info a {
+      color: #4a90e2;
+      text-decoration: none;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-info h2 {
+      text-align: center;
+      font-family: 'Georgia', serif; 
+      font-size: 1.8em; 
+      color: #333;
+      margin: 0; 
+    }
+
+    h3 {
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+      font-size: 1.5em;
+      color: #333;
+      text-align: center;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    ul li {
+      background-color: #f9f9f9;
+      margin: 10px 0;
+      padding: 15px;
+      border-radius: 5px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    ul li:hover {
+      background-color: #4a90e2;
+      color: #fff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px 0;
+      background-color: black;
+      color: lightskyblue;
+      position: relative;
+    }
+
+    footer p {
+      margin: 0;
+      font-size: 0.9em;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2em;
+      }
+
+      .contact-info, ul li {
+        font-size: 0.9em;
+      }
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="content">
+      <header>
+        <h1>STUDENT 04</h1>
+      </header>
+
+      <img src="Zurii.jpg" alt="Student Photo" class="profile-pic">
+
+      <div class="contact-info">
+        <p>
+          <b>Contact:</b> 
+          <a href="mailto:surakkitha.20232709@iit.ac.lk">surakkitha.20232709@iit.ac.lk</a><br>
+          <a href="mailto:s.galappaththi-waduge@rgu.ac.uk">s.galappaththi-waduge@rgu.ac.uk</a><br>
+          <br>
+          <h2>Surakkitha Galappaththi</h2>
+          <br>
+          RGU ID - 2409658<br>
+          IIT ID - 20232709<br>
+        </p>
+      </div>
+
+      <h3>Tasks Completed</h3>
+      <ul>
+        <li>Listing Page - Displaying the reviews of different users.</li>
+        <li>Part of the Page Editors Page.</li>
+        <li>Activation Form to subscribe for a Personalized Newsletter.</li>
+        <li>JavaScript validation to check compulsory fields are filled and a valid email address is inserted.</li>
+        <li>JavaScript functionality to change the background and text color of the listing page.(using a pull-down menu)</li>
+        <li>JavaScript to read and display the data from an XML file and display it on the listing page.</li>
+      </ul>
+    </div>
+
+    <footer>
+      <p>&copy; STUDENT 04 - 2024 - All Rights Reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>

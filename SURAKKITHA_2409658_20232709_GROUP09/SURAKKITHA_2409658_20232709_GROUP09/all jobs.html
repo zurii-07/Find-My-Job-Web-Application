@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find My Job | Discover your dream job</title>
+    <link rel="stylesheet" href="Home (index)/index.css">
+</head>
+<body>
+    <header class="header">
+        <section class="flex">
+            <div id="menu-btn" class="fas fa-bars-staggered"></div>
+            <a href="index.html" class="logo"><i class="fas fa-briefcase"></i>Find My Job</a>
+            <nav class="navbar">
+                <a href="index.html">Home</a>
+                <a href="quizes.html">Quizes</a>
+                <a href="shop.html">Shop</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="all jobs.html">All Jobs</a>
+                <a href="account.html">Account</a>
+                <a href="review.html">Reviews</a>
+                <a href="about us.html">About Us</a>
+            </nav>
+            <a href="#" class="btn" style="margin-top: 0;">POST JOB</a>
+        </section>
+    </header>
+<section class="job-filter">
+    <h1 class="heading">filter jobs</h1>
+
+    <form action="" method="post">
+        <div class="flex">
+            <div class="box">
+                <p>job title <span>*</span></p>
+                <input type="text" name="title" placeholder="keyword,catagory or company" required maxlength="20" class="input">
+            </div>
+            <div class="box">
+                <p>job location</p>
+                <input type="text" name="title" placeholder="city, state or country" required maxlength="50" class="input">
+                <input type="submit" value="search job" name="search" class="btn">
+            </div>
+        </div>
+        <div class="dropdown-container">
+            <div class="dropdown">
+                <input type="text" readonly placeholder="date posted" name="date" maxlength="20" class="output">
+                <div class="lists">
+                    <p class="items">today</p>
+                    <p class="items">3 days ago</p>
+                    <p class="items">7 days ago</p>
+                    <p class="items">10 days ago</p>
+                    <p class="items">15 days ago</p>
+                    <p class="items">30 days ago</p>
+                </div>
+            </div>
+            <div class="dropdown">
+                <input type="text" readonly name="date" placeholder="Estemated salary" maxlength="20" class="output">
+                <div class="lists">
+                    <p class="items">15k or less</p>
+                    <p class="items">10k - 25k</p>
+                    <p class="items">25k - 35k</p>
+                    <p class="items">35k - 50k</p>
+                    <p class="items">50k - 1lakh</p>
+                    <p class="items">1 lakh - 5 lakh</p>
+                    <p class="items">5 lakh - 10 lakh</p>
+                    <p class="items">10 lakh - 20 lakh</p>
+                    <p class="items">20 lakh - 50 lakh</p>
+                    <p class="items">50 lakh - 1 core</p>
+                    <p class="items">1 core - 5 core</p>
+                    <p class="items">5 core - 10 core</p>
+                    <p class="items">10 core - more</p>
+                </div>
+            </div>
+            <div class="dropdown">
+                <input type="text" readonly name="date" placeholder="job type" maxlength="20" class="output">
+                <div class="lists">
+                    <p class="items">Full-time</p>
+                    <p class="items">part-time</p>
+                    <p class="items">internship</p>
+                    <p class="items">contract</p>
+                    <p class="items">temperary</p>
+                    <p class="items">fresher</p>
+                </div>
+            </div>
+            <div class="dropdown">
+                <input type="text" readonly name="date" placeholder="Education level" maxlength="20" class="output">
+                <div class="lists">
+                    <p class="items">O/L</p>
+                    <p class="items">A/L</p>
+                    <p class="items">bachlor's degree</p>
+                    <p class="items">master's degree</p>
+                    <p class="items">diploma</p>
+                </div>
+            </div>
+            <div class="dropdown">
+                <input type="text" readonly name="date" placeholder="works shifts" maxlength="20" class="output">
+                <div class="lists">
+                    <p class="items">day shift</p>
+                    <p class="items">night shift</p>
+                    <p class="items">flexible shift</p>
+                    <p class="items">fixed shift</p>
+                </div>
+            </div>
+        </div>
+    </form>
+
+</section>
+
+    <section class="jobs-container">
+        <h1 class="heading">All jobs</h1>
+        <div class="box-container">
+            <div class="box">
+                <div class="company">
+                    <img src="Home (index)/images/companylogo1.jpg" alt="companylogo1">
+                    <div>
+                        <h3></h3>
+                        <p>2 days ago</p> 
+                    </div>
+               </div>
+               <h3 class="job title">Senior web developer</h3>
+               <p class="location"><i class="fas fa-map-marker-alt"></i><span>Colombo, Sri Lanka</span></p>
+               <div class="tags">
+                   <p><i class="fas fa-rupee-sign"></i><span>50k - 75k</span></p>
+                   <p><i class="fas fa-briefcase"></i><span>Part-time</span></p>
+                   <p><i class="fas fa-clock"></i><span>Day shift</span></p>
+               </div>
+               <div class="flex-btn">
+                   <a href="view_job.html" class="btn">View Details</a>
+                   <button type="submit" class="far fa-heart"></button>
+               </div>
+            </div>
+            <div class="box">
+                <div class="company">
+                    <img src="Home (index)/images/companylogo2.jpg" alt="companylogo2">
+                    <div>
+                        <h3>ABC Technologies</h3>
+                        <p>2 days ago</p> 
+                    </div>
+               </div>
+               <h3 class="job title">Data Scientist</h3>
+               <p class="location"><i class="fas fa-map-marker-alt"></i><span>Colombo, Sri Lanka</span></p>
+               <div class="tags">
+                   <p><i class="fas fa-rupee-sign"></i><span>80k - 120k</span></p>
+                   <p><i class="fas fa-briefcase"></i><span>Full-time</span></p>
+                   <p><i class="fas fa-clock"></i><span>Day shift</span></p>
+               </div>
+               <div class="flex-btn">
+                   <a href="view_job.html" class="btn">View Details</a>
+                   <button type="submit" class="far fa-heart"></button>
+               </div>
+            </div>
+            <div class="box">
+                <div class="company">
+                    <img src="Home (index)/images/companylogo3.jpg" alt="companylogo3">
+                    <div>
+                        <h3>XYZ Finance</h3>
+                        <p>3 days ago</p> 
+                    </div>
+               </div>
+               <h3 class="job title">Financial Analyst</h3>
+               <p class="location"><i class="fas fa-map-marker-alt"></i><span>Colombo, Sri Lanka</span></p>
+               <div class="tags">
+                   <p><i class="fas fa-rupee-sign"></i><span>60k - 90k</span></p>
+                   <p><i class="fas fa-briefcase"></i><span>Full-time</span></p>
+                   <p><i class="fas fa-clock"></i><span>Day shift</span></p>
+               </div>
+               <div class="flex-btn">
+                   <a href="view_job.html" class="btn">View Details</a>
+                   <button type="submit" class="far fa-heart"></button>
+               </div>
+            </div>
+            <div class="box">
+                <div class="company">
+                    <img src="Home (index)/images/companylogo4.jpg" alt="companylogo4">
+                    <div>
+                        <h3>Healthcare Plus</h3>
+                        <p>4 days ago</p> 
+                    </div>
+               </div>
+               <h3 class="job title">Nurse Practitioner</h3>
+               <p class="location"><i class="fas fa-map-marker-alt"></i><span>Kandy, Sri Lanka</span></p>
+               <div class="tags">
+                   <p><i class="fas fa-rupee-sign"></i><span>40k - 60k</span></p>
+                   <p><i class="fas fa-briefcase"></i><span>Full-time</span></p>
+                   <p><i class="fas fa-clock"></i><span>Night shift</span></p>
+               </div>
+               <div class="flex-btn">
+                   <a href="#" class="btn">View Details</a>
+                   <button type="submit" class="far fa-heart"></button>
+               </div>
+            </div>
+            <div class="box">
+                <div class="company">
+                    <img src="Home (index)/images/companylogo5.jpg" alt="companylogo5">
+                    <div>
+                        <h3>Global Education</h3>
+                        <p>5 days ago</p> 
+                    </div>
+               </div>
+               <h3 class="job title">English Teacher</h3>
+               <p class="location"><i class="fas fa-map-marker-alt"></i><span>Galle, Sri Lanka</span></p>
+               <div class="tags">
+                   <p><i class="fas fa-rupee-sign"></i><span>35k - 50k</span></p>
+                   <p><i class="fas fa-briefcase"></i><span>Full-time</span></p>
+                   <p><i class="fas fa-clock"></i><span>Day shift</span></p>
+               </div>
+               <div class="flex-btn">
+                   <a href="view_job.html" class="btn">View Details</a>
+                   <button type="submit" class="far fa-heart"></button>
+               </div>
+            </div>
+            <div class="box">
+                <div class="company">
+                    <img src="Home (index)/images/companylogo6.jpg" alt="companylogo6">
+                    <div>
+                        <h3>Creative Designs</h3>
+                        <p>1 week ago</p> 
+                    </div>
+               </div>
+               <h3 class="job title">Graphic Designer</h3>
+               <p class="location"><i class="fas fa-map-marker-alt"></i><span>Negombo, Sri Lanka</span></p>
+               <div class="tags">
+                   <p><i class="fas fa-rupee-sign"></i><span>45k - 65k</span></p>
+                   <p><i class="fas fa-briefcase"></i><span>Part-time</span></p>
+                   <p><i class="fas fa-clock"></i><span>Day shift</span></p>
+               </div>
+               <div class="flex-btn">
+                   <a href="view_job.html" class="btn">View Details</a>
+                   <button type="submit" class="far fa-heart"></button>
+               </div>
+            </div>
+            <div class="box">
+                <div class="company">
+                    <img src="Home (index)/images/companylogo6.jpg" alt="companylogo7">
+                    <div>
+                        <h3>BuildCorp</h3>
+                        <p>1 week ago</p> 
+                    </div>
+               </div>
+               <h3 class="job title">Construction Manager</h3>
+               <p class="location"><i class="fas fa-map-marker-alt"></i><span>Jaffna, Sri Lanka</span></p>
+               <div class="tags">
+                   <p><i class="fas fa-rupee-sign"></i><span>70k - 100k</span></p>
+                   <p><i class="fas fa-briefcase"></i><span>Full-time</span></p>
+                   <p><i class="fas fa-clock"></i><span>Day shift</span></p>
+               </div>
+               <div class="flex-btn">
+                   <a href="#" class="btn">View Details</a>
+                   <button type="submit" class="far fa-heart"></button>
+               </div>
+            </div>
+            <div class="box">
+                <div class="company">
+                    <img src="Home (index)/images/companylogo8.jpg" alt="companylogo8">
+                    <div>
+                        <h3>Market Masters</h3>
+                        <p>2 weeks ago</p> 
+                    </div>
+               </div>
+               <h3 class="job title">Marketing Specialist</h3>
+               <p class="location"><i class="fas fa-map-marker-alt"></i><span>Matara, Sri Lanka</span></p>
+               <div class="tags">
+                   <p><i class="fas fa-rupee-sign"></i><span>55k - 85k</span></p>
+                   <p><i class="fas fa-briefcase"></i><span>Full-time</span></p>
+                   <p><i class="fas fa-clock"></i><span>Day shift</span></p>
+               </div>
+               <div class="flex-btn">
+                   <a href="view_job.html" class="btn">View Details</a>
+                   <button type="submit" class="far fa-heart"></button>
+               </div>
+            </div>
+            <div class="box">
+                <div class="company">
+                    <img src="Home (index)/images/companylogo9.jpg" alt="companylogo9">
+                    <div>
+                        <h3>Tech Innovators</h3>
+                        <p>2 weeks ago</p> 
+                    </div>
+               </div>
+               <h3 class="job title">Software Engineer</h3>
+               <p class="location"><i class="fas fa-map-marker-alt"></i><span>Kandy, Sri Lanka</span></p>
+               <div class="tags">
+                   <p><i class="fas fa-rupee-sign"></i><span>90k - 130k</span></p>
+                   <p><i class="fas fa-briefcase"></i><span>Full-time</span></p>
+                   <p><i class="fas fa-clock"></i><span>Day shift</span></p>
+               </div>
+               <div class="flex-btn">
+                   <a href="view_job.html" class="btn">View Details</a>
+                   <button type="submit" class="far fa-heart"></button>
+               </div>
+            </div>
+            <div class="box">
+                <div class="company">
+                    <img src="Home (index)/images/companylogo10.jpg" alt="companylogo10">
+                    <div>
+                        <h3>Foodies</h3>
+                        <p>3 weeks ago</p> 
+                    </div>
+               </div>
+               <h3 class="job title">Restaurant Manager</h3>
+               <p class="location"><i class="fas fa-map-marker-alt"></i><span>Galle, Sri Lanka</span></p>
+               <div class="tags">
+                   <p><i class="fas fa-rupee-sign"></i><span>50k - 80k</span></p>
+                   <p><i class="fas fa-briefcase"></i><span>Full-time</span></p>
+                   <p><i class="fas fa-clock"></i><span>Day shift</span></p>
+               </div>
+               <div class="flex-btn">
+                   <a href="view_job.html" class="btn">View Details</a>
+                   <button type="submit" class="far fa-heart"></button>
+               </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer class="custom-footer">
+        <div class="footer-row">
+            <div class="footer-col">
+                <img src="Home (index)/images/findmyJob.jpg" class="footer-logo">
+                <p>FindMyJob.com is one of the leading and most trusted job finding platforms globally,
+                    dedicated to bridging the gap between top talent and exceptional career opportunities.
+                    Our commitment to personalized job matching, comprehensive career resources, and industry-leading
+                    networking features ensures that every user can unlock their full potential and achieve their professional goals.
+                </p>
+            </div>
+    
+            <div class="footer-col">
+                <h3>Office
+                    <div class="footer-underline"><span></span></div>
+                </h3>
+                <p>Dreamland Castle,</p>
+                <p>No.17, Flying Carpet Street,</p>
+                <p>Wonderland City, Fantasy Island,</p>
+                <p>Sri Lanka.</p>
+                <p class="CompanyEmail">findmyjob@outlook.com</p>
+                <h4>+94 71 234 5678</h4>
+            </div>
+    
+            <div class="footer-col">
+                <h3>Quick Links
+                    <div class="footer-underline"><span></span></div>
+                </h3>
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">Services</a></li>
+                    <li><a href="">About Us</a></li>
+                    <li><a href="">Features</a></li>
+                    <li><a href="">Contacts</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-col">
+                <h3>Newsletter
+                    <div class="footer-underline"><span></span></div>
+                </h3>
+                <p>
+                    <b>Join the Community!</b>
+                    Hey! No need to constantly check our website.<br>
+                    Get all the latest updates delivered straight to your inbox.
+                    Engage with our newsletter for the latest updates and news.
+                </p>
+    
+                <form id="subscribeForm">
+                    <label for="subscriberName"></label>
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" id="subscriberName" name="name" placeholder="Your Name"><br>
+                    <br>
+                    <label for="subscriberEmail"></label>
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" id="subscriberEmail" name="email" placeholder="Email Address"><br>
+                    <br>
+                    <button type="submit">Subscribe</button>
+                </form>
+                <div class="footer-SocialMediaIcons">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-square-x-twitter"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-whatsapp"></i>
+                </div>
+                <div id="subscribersList"></div>
+            </div>
+    
+            
+            <div class="footer-col">
+                <h3>Editor's Pages
+                    <div class="footer-underline"><span></span></div>
+                </h3>
+                <ul>
+                    <li><a href="About us/avishka - editors page/avishka.html">2409098 - Avishka</a></li>
+                    <li><a href="About us/tharusha - editors page/Editors_page_Tharusha.html">2409101 - Tharusha</a></li>
+                    <li><a href="About us/vihanga -editors page/editors page.html">2409099 - Vihanga</a></li>
+                    <li><a href="About us/surakkitha - editors page/editor.html">2409658 - Surrakkitha</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Add some responds
+                    <div class="footer-underline"><span></span></div>
+                </h3>
+                <form id="complaintForm">
+                    <label for="complaintEmail">Your Email:</label>
+                    <input type="email" id="complaintEmail" name="email" placeholder="Your Email" required><br><br>
+                    <label for="complaintMessage">Your Complaint:</label>
+                    <textarea id="complaintMessage" name="message" placeholder="Type your complaint here..." rows="4" required></textarea><br><br>
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+        </div>
+        <hr>
+        <p class="footer-copyright">findMyJob © 2024 - All Rights Reserved</p>
+    </footer>
+
+
+    
+<script src="index.js"></script>
+</body>
+</html>
